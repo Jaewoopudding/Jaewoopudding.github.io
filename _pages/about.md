@@ -25,6 +25,8 @@ If you would like to discuss research, explore collaborations, or just have a ch
 
 
 # 🔥 News
+- 2026.11: &nbsp;🏆 Selected as a winner of the <span style="color:red">**Qualcomm Innovation Fellowship 2026 Korea**</span>
+- 2026.11: &nbsp;🎉🎉 2 papers accepted at AAAI 2027
 - 2026.09: &nbsp;🎉🎉 2 papers accepted at NeurIPS 2026
 - 2026.06: &nbsp;🎉🎉 3 workshop papers accepted at ICML 2026 (SPIGM, DEMO, RLxF)
 - 2026.01: &nbsp;🎉🎉 2 papers accepted at ICLR 2026
@@ -48,15 +50,24 @@ If you would like to discuss research, explore collaborations, or just have a ch
 
 ## Preprints
 
-- **[P2] FestDPO: Few-step Generator Alignment with Direct Preference Optimization**  
-[[paper]](https://arxiv.org/abs/2609.34673)  
-**Jaewoo Lee**, Kyuil Sim, Hyeongyu Kang, Kanghoon Lee, Woocheol Shin, Jinkyoo Park
+- **[P2] Noise-Space Reward Alignment for Few-Step Generative Models**  
+[[paper]](https://arxiv.org/abs/2610.21125)  
+Woocheol Shin, Taeyoung Yun, Jiwon Sung, Hyeongyu Kang, Jeongmin Park, Kyuil Sim, Dohyun Kim, Yutong He, Jinkyoo Park
 
-- **[P1] Robust Exploration through Generative Replay**  
-Inhyuck Song, Taeyoung Yun, **Jaewoo Lee**, Jinkyoo Park  
-<span style="color:darkorchid">**ICML 2026 RLxF Workshop**</span>
+- **[P1] FestDPO: Few-step Generator Alignment with Direct Preference Optimization**  
+[[paper]](https://arxiv.org/abs/2609.34673)  
+**Jaewoo Lee**\*, Kyuil Sim\*, Hyeongyu Kang, Kanghoon Lee, Woocheol Shin, Jinkyoo Park
 
 ## Conference Publications
+
+- **[C10] Robust Exploration through Generative Replay**  
+Inhyuck Song, Taeyoung Yun, **Jaewoo Lee**, Jinkyoo Park  
+<span style="color:darkorchid">**AAAI 2027**</span>  
+<span style="color:darkorchid">**ICML 2026 RLxF Workshop**</span>
+
+- **[C9] Learning Path Recommendation via Self-Corrective Discrete Diffusion with Pedagogically Aware Guidance**  
+Jiwon Jeong, Hyeongyu Kang, Donghee Han, **Jaewoo Lee**, Taeyoung Yun, Mun Young Yi, Jinkyoo Park  
+<span style="color:darkorchid">**AAAI 2027**</span>
 
 - **[C8] Aligning Few-Step Generative Models by Amortizing Sample-based Variational Inference**  
 [[paper]](https://arxiv.org/abs/2605.26552) / [[code]](https://github.com/Jaewoopudding/FAV)  
@@ -78,7 +89,8 @@ Chihyeon Song, **Jaewoo Lee**, Jinkyoo Park
 - **[C5] Diffusion Fine-Tuning via Reparameterized Policy Gradient of the Soft Q-Function**  
 [[paper]](https://arxiv.org/abs/2512.04559) / [[code]](https://github.com/Shin-woocheol/SQDF)  
 Hyeongyu Kang\*, **Jaewoo Lee**\*, Woocheol Shin\*, Kiyoung Om, Jinkyoo Park  
-<span style="color:darkorchid">**ICLR 2026**</span>
+<span style="color:darkorchid">**ICLR 2026**</span>  
+<span style="color:red">**🏆 Qualcomm Innovation Fellowship 2026 Korea Winner**</span>
 
 - **[C4] Diffusion Alignment as Variational Expectation-Maximization**  
 [[paper]](https://arxiv.org/abs/2510.00502) / [[code]](https://github.com/Jaewoopudding/dav)  
@@ -103,7 +115,9 @@ Taeyoung Yun, Sujin Yun, **Jaewoo Lee**, Jinkyoo Park
 <span style="color:darkorchid">**ICLR 2024 GenAI4DM Workshop (Spotlight)**</span>
 
 # 🎖 Honors and Awards
+- *2026.11* Winner of Qualcomm Innovation Fellowship 2026 Korea (Qualcomm), for "Diffusion Fine-Tuning via Reparameterized Policy Gradient of the Soft Q-Function"
 - *2021.09* Dean's List, Sungkyunkwan University (honor for academic excellence)
+- *2021.09* Engineering Innovation Award, Sungkyunkwan University (behavior cloning for a surgical robot system with a sensor glove)
 - *2021.02* Excellence Award for Optimizing Shipbuilding Process Competition (Korea Shipbuilding and Offshore Engineering)
 - *2020.09* Dean's List, Sungkyunkwan University (honor for academic excellence)
 
