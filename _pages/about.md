@@ -112,7 +112,7 @@ Taeyoung Yun, Sujin Yun, **Jaewoo Lee**, Jinkyoo Park
 [[paper]](https://arxiv.org/abs/2405.16907) / [[code]](https://github.com/Jaewoopudding/GTA)  
 **Jaewoo Lee**\*, Sujin Yun\*, Taeyoung Yun, Jinkyoo Park  
 <span style="color:darkorchid">**NeurIPS 2024**</span>  
-<span style="color:darkorchid">**ICLR 2024 GenAI4DM Workshop (Spotlight)**</span>
+<span style="color:darkorchid">**ICLR 2024 GenAI4DM Workshop**</span> <span style="color:red">**(Spotlight)**</span>
 
 # 🎖 Honors and Awards
 - *2026.11* Winner of Qualcomm Innovation Fellowship 2026 Korea (Qualcomm), for "Diffusion Fine-Tuning via Reparameterized Policy Gradient of the Soft Q-Function"
