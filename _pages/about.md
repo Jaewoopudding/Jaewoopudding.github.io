@@ -23,6 +23,8 @@ My research interest lies in aligning generative models with human intention thr
 
 If you would like to discuss research, explore collaborations, or just have a chat, please feel free to contact me anytime at <a href="mailto:jaewoo@kaist.ac.kr" style="color: #7289da; text-decoration: none;">jaewoo@kaist.ac.kr</a> — I am always happy to hear from you!
 
+**I’ll be at NeurIPS 2026 in Sydney 🇦🇺! I’d love to chat. Feel free to reach out!**
+
 
 # 🔥 News
 - 2026.11: &nbsp;🏆 Selected as a winner of the <span style="color:red">**Qualcomm Innovation Fellowship 2026 Korea**</span>
