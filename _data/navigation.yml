@@ -12,12 +12,14 @@ main:
   # - title: "Invited Talks"
   #   url: "/#-invited-talks"
 
-  - title: "Internships"
-    url: "/#-internships"
+  - title: "Selected Publications"
+    url: "/#-selected-publications"
 
-  - title: "Publications"
-    url: "/#-publications"
+  - title: "Working Experiences"
+    url: "/#-working-experiences"
 
   - title: "Honors and Awards"
     url: "/#-honors-and-awards"
 
+  - title: "Publications"
+    url: "/#-publications"

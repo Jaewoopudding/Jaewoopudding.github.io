@@ -39,11 +39,47 @@ If you would like to discuss research, explore collaborations, or just have a ch
 - *2023.03 - 2025.02*, M.S in Graduate School of AI, KAIST
 - *2016.03 - 2022.02*, B.S in Mechanical Engineering, Sungkyunkwan University
 
+# ⭐ Selected Publications
+(\*: Equal Contribution, †: Equal Corresponding Author)
+
+- **[P1] FestDPO: Few-step Generator Alignment with Direct Preference Optimization**  
+[[paper]](https://arxiv.org/abs/2609.34673)  
+**Jaewoo Lee**\*, Kyuil Sim\*, Hyeongyu Kang, Kanghoon Lee, Woocheol Shin, Jinkyoo Park
+
+- **[C8] Aligning Few-Step Generative Models by Amortizing Sample-based Variational Inference**  
+[[paper]](https://arxiv.org/abs/2605.26552) / [[code]](https://github.com/Jaewoopudding/FAV)  
+**Jaewoo Lee**\*, Hyeongyu Kang\*, Dohyun Kim, Kyuil Sim, Woocheol Shin, Minsu Kim, Taeyoung Yun, Jeongjae Lee, Sanghyeok Choi, Tabitha Edith Lee, Jong Chul Ye†, Jinkyoo Park†  
+<span style="color:darkorchid">**NeurIPS 2026**</span>  
+<span style="color:darkorchid">**ICML 2026 SPIGM Workshop**</span>
+
+- **[C5] Diffusion Fine-Tuning via Reparameterized Policy Gradient of the Soft Q-Function**  
+[[paper]](https://arxiv.org/abs/2512.04559) / [[code]](https://github.com/Shin-woocheol/SQDF)  
+Hyeongyu Kang\*, **Jaewoo Lee**\*, Woocheol Shin\*, Kiyoung Om, Jinkyoo Park  
+<span style="color:darkorchid">**ICLR 2026**</span>  
+<span style="color:red">**🏆 Qualcomm Innovation Fellowship 2026 Korea Winner**</span>
+
+- **[C4] Diffusion Alignment as Variational Expectation-Maximization**  
+[[paper]](https://arxiv.org/abs/2510.00502) / [[code]](https://github.com/Jaewoopudding/dav)  
+**Jaewoo Lee**, Minsu Kim, Sanghyeok Choi, Inhyuck Song, Sujin Yun, Hyeongyu Kang, Woocheol Shin, Taeyoung Yun, Kiyoung Om, Jinkyoo Park  
+<span style="color:darkorchid">**ICLR 2026**</span>
+
+- **[C1] GTA: Generative Trajectory Augmentation with Guidance for Offline Reinforcement Learning**  
+[[paper]](https://arxiv.org/abs/2405.16907) / [[code]](https://github.com/Jaewoopudding/GTA)  
+**Jaewoo Lee**\*, Sujin Yun\*, Taeyoung Yun, Jinkyoo Park  
+<span style="color:darkorchid">**NeurIPS 2024**</span>  
+<span style="color:red">**🏆 Spotlight Presentation @ ICLR 2024 GenAI4DM Workshop**</span>
+
 # 💻 Working Experiences
 - *2023.03 - current*, Cofounder & Research Engineer, MongooseAI
 - *2022.02 - 2023.02*, Software Engineer, Samsung Electronics AI Center
 - *2021.07 - 2021.08*, Intern Data Scientist, Samsung Electronics AI Center
 
+# 🎖 Honors and Awards
+- *2026.11* Winner of Qualcomm Innovation Fellowship 2026 Korea (Qualcomm), for "Diffusion Fine-Tuning via Reparameterized Policy Gradient of the Soft Q-Function"
+- *2021.09* Dean's List, Sungkyunkwan University (honor for academic excellence)
+- *2021.09* Engineering Innovation Award, Sungkyunkwan University (behavior cloning for a surgical robot system with a sensor glove)
+- *2021.02* Excellence Award for Optimizing Shipbuilding Process Competition (Korea Shipbuilding and Offshore Engineering)
+- *2020.09* Dean's List, Sungkyunkwan University (honor for academic excellence)
 
 # 📝 Publications 
 (\*: Equal Contribution, †: Equal Corresponding Author) 
@@ -113,13 +149,6 @@ Taeyoung Yun, Sujin Yun, **Jaewoo Lee**, Jinkyoo Park
 **Jaewoo Lee**\*, Sujin Yun\*, Taeyoung Yun, Jinkyoo Park  
 <span style="color:darkorchid">**NeurIPS 2024**</span>  
 <span style="color:red">**🏆 Spotlight Presentation @ ICLR 2024 GenAI4DM Workshop**</span>
-
-# 🎖 Honors and Awards
-- *2026.11* Winner of Qualcomm Innovation Fellowship 2026 Korea (Qualcomm), for "Diffusion Fine-Tuning via Reparameterized Policy Gradient of the Soft Q-Function"
-- *2021.09* Dean's List, Sungkyunkwan University (honor for academic excellence)
-- *2021.09* Engineering Innovation Award, Sungkyunkwan University (behavior cloning for a surgical robot system with a sensor glove)
-- *2021.02* Excellence Award for Optimizing Shipbuilding Process Competition (Korea Shipbuilding and Offshore Engineering)
-- *2020.09* Dean's List, Sungkyunkwan University (honor for academic excellence)
 
 <!-- # 💬 Invited Talks
 - *2021.06*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
