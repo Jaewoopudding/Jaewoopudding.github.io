@@ -73,15 +73,14 @@ Hyeongyu Kang\*, **Jaewoo Lee**\*, Woocheol Shin\*, Kiyoung Om, Jinkyoo Park
 
 # 💻 Working Experiences
 - *2023.03 - current*, Cofounder & Research Engineer, MongooseAI
-- *2022.02 - 2023.02*, Software Engineer, Samsung Electronics AI Center
+- *2022.02 - 2023.02*, Data Scientist, Samsung Electronics AI Center
 - *2021.07 - 2021.08*, Intern Data Scientist, Samsung Electronics AI Center
 
 # 🎖 Honors and Awards
 - *2026.11* Winner of Qualcomm Innovation Fellowship 2026 Korea (Qualcomm), for "Diffusion Fine-Tuning via Reparameterized Policy Gradient of the Soft Q-Function"
-- *2021.09* Dean's List, Sungkyunkwan University (honor for academic excellence)
+- *2020.09, 2021.09* Dean's List, Sungkyunkwan University (honor for academic excellence)
 - *2021.09* Engineering Innovation Award, Sungkyunkwan University (behavior cloning for a surgical robot system with a sensor glove)
 - *2021.02* Excellence Award for Optimizing Shipbuilding Process Competition (Korea Shipbuilding and Offshore Engineering)
-- *2020.09* Dean's List, Sungkyunkwan University (honor for academic excellence)
 
 # 📝 Publications 
 (\*: Equal Contribution, †: Equal Corresponding Author) 
