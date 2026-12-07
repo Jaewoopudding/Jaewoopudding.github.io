@@ -79,7 +79,7 @@ Hyeongyu Kang\*, **Jaewoo Lee**\*, Woocheol Shin\*, Kiyoung Om, Jinkyoo Park
 # 🎖 Honors and Awards
 - *2026.11* Winner of Qualcomm Innovation Fellowship 2026 Korea (Qualcomm), for "Diffusion Fine-Tuning via Reparameterized Policy Gradient of the Soft Q-Function"
 - *2020.09, 2021.09* Dean's List, Sungkyunkwan University (honor for academic excellence)
-- *2021.09* Engineering Innovation Award, Sungkyunkwan University (behavior cloning for a surgical robot system with a sensor glove)
+- *2021.09* Engineering Innovation Award, Sungkyunkwan University (teleoperation system with sensor glove for the surgical robot)
 - *2021.02* Excellence Award for Optimizing Shipbuilding Process Competition (Korea Shipbuilding and Offshore Engineering)
 
 # 📝 Publications 
