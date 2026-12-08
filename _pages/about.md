@@ -19,7 +19,7 @@ redirect_from:
 
 I am a PhD student at <a href="http://silab.kaist.ac.kr/" style="color: #7289da; text-decoration: none;">System Intelligence</a> lab in KAIST. I am fortunate to be advised by Professor <a href="https://scholar.google.com/citations?user=sH2a0nkAAAAJ&hl=en" style="color: #7289da; text-decoration: none;">Jinkyoo Park</a>. Here is my <a href="/assets/CV_Jaewoo.pdf" class="link-in-list" style="color: #7289da; text-decoration: none;"> cv</a>.
 
-My research interest lies in aligning generative models with human intention through the principles of reinforcement learning and probabilistic inference. I enjoy applying aligning techniques to real-world applications such as visual generation, robotics control, and scientific discovery.
+I build a reinforcement learning framework for aligning generative models to produce outputs with desirable properties (e.g., agency, safety, and human preference). I focus on a synergistic cycle of (1) learning better from data, and (2) generating better data for learning.
 
 If you would like to discuss research, explore collaborations, or just have a chat, please feel free to contact me anytime at <a href="mailto:jaewoo@kaist.ac.kr" style="color: #7289da; text-decoration: none;">jaewoo@kaist.ac.kr</a> — I am always happy to hear from you!
 
