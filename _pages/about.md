@@ -25,15 +25,15 @@ If you would like to discuss research, explore collaborations, or just have a ch
 
 
 # 🔥 News
-- 2026.12: &nbsp;🎉🎉 1 paper accepted at ICLR 2027
+- 2026.12: &nbsp;1 paper accepted at ICLR 2027
 - 2026.11: &nbsp;🏆 Selected as a winner of the <span style="color:red">**Qualcomm Innovation Fellowship 2026 Korea**</span>
-- 2026.11: &nbsp;🎉🎉 2 papers accepted at AAAI 2027
-- 2026.09: &nbsp;🎉🎉 2 papers accepted at NeurIPS 2026
-- 2026.06: &nbsp;🎉🎉 3 workshop papers accepted at ICML 2026 (SPIGM, DEMO, RLxF)
-- 2026.01: &nbsp;🎉🎉 2 papers accepted at ICLR 2026
-- 2026.01: &nbsp;🎉🎉 1 paper accepted at AISTATS 2026
-- 2025.05: &nbsp;🎉🎉 1 paper accepted at ICML 2025
-- 2024.09: &nbsp;🎉🎉 2 papers accepted at NeurIPS 2024
+- 2026.11: &nbsp;2 papers accepted at AAAI 2027
+- 2026.09: &nbsp;2 papers accepted at NeurIPS 2026
+- 2026.06: &nbsp;3 workshop papers accepted at ICML 2026 (SPIGM, DEMO, RLxF)
+- 2026.01: &nbsp;2 papers accepted at ICLR 2026
+- 2026.01: &nbsp;1 paper accepted at AISTATS 2026
+- 2025.05: &nbsp;1 paper accepted at ICML 2025
+- 2024.09: &nbsp;2 papers accepted at NeurIPS 2024
 
 # 📖 Educations
 - *2025.03 - current*, Ph.D in Industrial and Systems Engineering, KAIST
