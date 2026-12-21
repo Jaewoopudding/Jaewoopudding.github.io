@@ -23,10 +23,9 @@ I build a reinforcement learning framework for aligning generative models to pro
 
 If you would like to discuss research, explore collaborations, or just have a chat, please feel free to contact me anytime at <a href="mailto:jaewoo@kaist.ac.kr" style="color: #7289da; text-decoration: none;">jaewoo@kaist.ac.kr</a> — I am always happy to hear from you!
 
-**I’ll be at NeurIPS 2026 in Sydney 🇦🇺! I’d love to chat. Feel free to reach out!**
-
 
 # 🔥 News
+- 2026.12: &nbsp;🎉🎉 1 paper accepted at ICLR 2027
 - 2026.11: &nbsp;🏆 Selected as a winner of the <span style="color:red">**Qualcomm Innovation Fellowship 2026 Korea**</span>
 - 2026.11: &nbsp;🎉🎉 2 papers accepted at AAAI 2027
 - 2026.09: &nbsp;🎉🎉 2 papers accepted at NeurIPS 2026
@@ -87,18 +86,19 @@ Hyeongyu Kang\*, **Jaewoo Lee**\*, Woocheol Shin\*, Kiyoung Om, Jinkyoo Park
 
 ## Preprints
 
-- **[P3] Noise-Space Safety Corrector for Vision-Language-Action Models**  
+- **[P2] Noise-Space Safety Corrector for Vision-Language-Action Models**  
 Dohyun Kim, Kyungyoon Jung, Hyeongyu Kang, Taeyoung Yun, **Jaewoo Lee**, Jeongmin Park, Kyuil Sim, Woocheol Shin, Jinkyoo Park
-
-- **[P2] Noise-Space Reward Alignment for Few-Step Generative Models**  
-[[paper]](https://arxiv.org/abs/2610.21125)  
-Woocheol Shin, Taeyoung Yun, Jiwon Sung, Hyeongyu Kang, Jeongmin Park, **Jaewoo Lee**, Kyuil Sim, Dohyun Kim, Yutong He, Jinkyoo Park
 
 - **[P1] FestDPO: Few-step Generator Alignment with Direct Preference Optimization**  
 [[paper]](https://arxiv.org/abs/2609.34673)  
 **Jaewoo Lee**\*, Kyuil Sim\*, Hyeongyu Kang, Kanghoon Lee, Woocheol Shin, Jinkyoo Park
 
 ## Conference Publications
+
+- **[C11] Noise-Space Reward Alignment for Few-Step Generative Models**  
+[[paper]](https://arxiv.org/abs/2610.21125)  
+Woocheol Shin, Taeyoung Yun, Jiwon Sung, Hyeongyu Kang, Jeongmin Park, **Jaewoo Lee**, Kyuil Sim, Dohyun Kim, Yutong He, Jinkyoo Park  
+<span style="color:darkorchid">**ICLR 2027**</span>
 
 - **[C10] Robust Exploration through Generative Replay**  
 Inhyuck Song, Taeyoung Yun, **Jaewoo Lee**, Jinkyoo Park  
