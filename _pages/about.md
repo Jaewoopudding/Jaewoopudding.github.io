@@ -87,6 +87,7 @@ Hyeongyu Kang\*, **Jaewoo Lee**\*, Woocheol Shin\*, Kiyoung Om, Jinkyoo Park
 ## Preprints
 
 - **[P2] Noise-Space Safety Corrector for Vision-Language-Action Models**  
+[[paper]](https://arxiv.org/abs/2612.03665)  
 Dohyun Kim, Kyungyoon Jung, Hyeongyu Kang, Taeyoung Yun, **Jaewoo Lee**, Jeongmin Park, Kyuil Sim, Woocheol Shin, Jinkyoo Park
 
 - **[P1] FestDPO: Few-step Generator Alignment with Direct Preference Optimization**  
